@@ -1,0 +1,194 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--background);
+  color: var(--text-color);
+}
+
+
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+
+
+  height: 5vw;
+  background-color: var(--header-bg) ;
+  color: #111; /* This color isn't used for text in header, kept as-is, but text color is handled by links */
+  display: flex;
+  align-items: center;
+
+  justify-content: space-between;
+  padding: 0 4vw;
+  box-shadow: 0 0.2vw 1vw var(--header-shadow);
+  z-index: 10000;
+}
+
+#menu-btn {
+  
+    
+  
+  width: 1.8vw;
+  height: 1.3vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  cursor: pointer;
+
+  margin-right: 2vw;
+}
+
+#menu-btn span{
+    height: 0.026vw;
+    background-color: var(--text-color);
+     transition: all 0.3s ease-in-out; /* Добавлено для плавности */
+}
+
+#menu-btn.show span:nth-child(1){
+    transform: rotate(45deg) translateY(8px);
+    transition: all 0.3s ease-in-out;
+}
+
+#menu-btn.show span:nth-child(2){
+    display: none;
+}
+
+#menu-btn.show span:nth-child(3){
+    transform: rotate(-45deg) translateY(-8px);
+    transition: all 0.3s ease-in-out;
+}
+
+
+header nav ul {
+  margin-right: 8vw !important;
+  list-style: none;
+  display: flex;
+  gap: 3vw;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--header-link-color); /* Using a fallback color for links in header in case it is not defined */
+  font-weight: 500;
+  font-size: 1vw;
+  font-family: "Inter", sans-serif;
+}
+
+header nav a:hover {
+  color: var(--link-color);
+}
+
+#sidebar.active {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 15vw !important;
+  height: 95vw !important;
+  background-color: var(--sidebar-bg);
+  box-shadow: 0.3vw 0 1vw var(--sidebar-shadow);
+  padding-top: 2vw;
+  transition: left 1s ease-in-out; 
+}
+
+#sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: fixed !important;
+  
+}
+
+#sidebar a {
+  display: block;
+  padding: 1.2vw 2vw;
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 1vw;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+}
+
+#sidebar a:hover {
+  background: var(--sidebar-hover-bg);
+  color: var(--link-color);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 10vw;
+  width: 100vw;
+  height: 3.5vw;
+  background: var(--header-bg);
+  color: var(--footer-text-color);
+  text-align: center;
+  line-height: 3.5vw;
+  font-size: 0.9vw;
+  font-family: "Inter", sans-serif;
+  box-shadow: 0 -0.2vw 1vw var(--sidebar-shadow);
+  z-index: 1000;
+}
+
+.pages {
+    display: none;
+
+}
+
+.pages.active{
+    display: block;
+    position: absolute;
+    top: 5vw;
+    height: 95vw;
+    background-color: var(--sidebar-bg);
+    width: 15vw;
+    
+    transition: all 1s ease-in-out;
+
+}
+
+
+#theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2vw; 
+    color: var(--header-link-color, #333);
+    padding: 0;
+    margin-left: 1vw;
+    margin-top:0.2vw;
+    transition: color 0.3s ease;
+    
+}
+
+#theme-toggle:hover {
+    color: var(--link-color); 
+}
+
+
+.top{
+  background-color: aqua;
+  width: 3vw;
+}
+
+#toTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 10px 15px;
+    font-size: 18px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none; /* скрыта по умолчанию */
+    transition: opacity 0.3s;
+}
+#toTop:hover {
+    background-color: #555;
+}

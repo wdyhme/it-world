@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: var(--background);
+    color: var(--text-color);
+
+    line-height: 1.6;
+}
+
+main {
+    margin-top: 5vw;
+    margin-left: 0;
+    padding: 2vw;
+      min-height: calc(100vh - 8.5vw);
+
+    transition: margin-left 0.3s ease;
+}
+
+h1 {
+    font-family: "Space Grotesk",  sans-serif;
+
+      font-size: 2.5vw;
+    text-align: center;
+    margin: 4vw 0 3vw;
+      color: var(--link-color);
+    font-weight: 700;
+}
+
+h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.8vw;
+    margin: 3vw 0 2vw;
+     
+    color: var(--link-color);
+    font-weight: 600;
+}
+
+article {
+    background: var(--article-bg);
+    border-radius: 12px;
+    padding: 2.5vw;
+    margin-bottom: 2vw;
+    box-shadow: 0 2px 12px var(--article-shadow);
+    border: 1px solid var(--article-border);
+
+}
+
+p {
+    font-size: 1.1vw;
+    color: var(--paragraph-color, #424242);
+    margin-bottom: 1.5vw;
+    line-height: 1.7;
+}
+
+.content-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 2vw;
+
+    margin-top: 1.5vw;
+}
+
+.text-content {
+    
+    padding: 1vw 0;
+
+}
+
+.video-content {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(30, 136, 229, 0.15);
+}
+
+.video-content iframe {
+    min-width: 100%;
+    height: 315px;
+    border: none;
+    border-radius: 8px;
+
+}
+
+.highlight {
+    background: linear-gradient(120deg, var(--highlight-start) 0%, var(--highlight-end) 100%);
+    padding: 2vw;
+    border-radius: 8px;
+    
+
+    margin: 1.5vw 0;
+    border-left: 4px solid var(--highlight-border);
+}
+
+.wrap{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-width: 55vw;
+
+}
+
+.var1{
+    display: flex;
+    gap: 50px
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2vw;
+    background: var(--article-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px var(--article-shadow);
+    border: 1px solid var(--article-border);
+}
+
+label{
+    margin-top: 1.5vw;
+    font-size: 1.1vw;
+    font-weight: 600;
+    color: var(--text-color);
+    font-family: "Inter", sans-serif;
+}
+
+input{
+    width: 100%;
+    height: 3vw;
+    font-size: 1.1vw;
+    border-radius: 8px;
+    padding: 0.8vw 1vw;
+    margin-top: 0.5vw;
+    border: 2px solid var(--article-border);
+    background: var(--background);
+    color: var(--text-color);
+    font-family: "Inter", sans-serif;
+    transition: all 0.3s ease;
+}
+
+input:focus{
+    outline: none;
+    border-color: var(--link-color);
+    box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.1);
+}
+
+textarea{
+    border-radius: 8px;
+    width: 100% !important;
+    height: 10vw !important;
+    font-size: 1.1vw;
+    padding: 0.8vw 1vw;
+    margin-top: 0.5vw;
+    border: 2px solid var(--article-border);
+    background: var(--background);
+    color: var(--text-color);
+    font-family: "Inter", sans-serif;
+    resize: vertical;
+    transition: all 0.3s ease;
+}
+
+textarea:focus{
+    outline: none;
+    border-color: var(--link-color);
+    box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.1);
+}
+
+#warning{
+    color: #e53935;
+    font-size: 1vw;
+    margin-top: 0.5vw;
+    display: none;
+    font-weight: 500;
+}
+
+#submit{
+    width: 100%;
+    height: 3.5vw;
+    background: var(--link-color);
+    color: white;
+    font-size: 1.2vw;
+    font-weight: 600;
+    margin-top: 2vw;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Space Grotesk", sans-serif;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#submit:hover{
+    background: hsl(210, 100%, 40%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3);
+}
+
+#submit:active{
+    transform: translateY(0);
+}

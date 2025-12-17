@@ -1,0 +1,26 @@
+:root {
+   
+    --background: hsl(210, 40%, 98%);
+    --text-color: hsl(210, 40%, 15%);
+    --link-color: hsl(210, 100%, 48%); 
+    --header-bg: #ffffff;
+    --header-shadow: rgba(0, 0, 0, 0.08);
+
+ 
+    --sidebar-bg: #f3f6fa;
+    --sidebar-hover-bg: #e3f2fd;
+    --sidebar-shadow: rgba(0, 0, 0, 0.05);
+
+    
+    --article-bg: var(--background);
+    --article-border: #e3f2fd;
+    --article-shadow: rgba(0, 0, 0, 0.08);
+
+
+    --highlight-start: #e3f2fd;
+    --highlight-end: #bbdefb;
+    --highlight-border: var(--link-color);
+
+
+    --footer-text-color: #666;
+}

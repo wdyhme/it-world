@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - IT World</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="root.css" />
+
+    <!-- Используя jsdelivr -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <!-- Или используя unpkg -->
+  <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>Contact Us</h1>
+        <form id="form" action>
+           <label for="name">Ваше имя: </label>
+           <input required id="name" placeholder="Введите ваше имя" name="name">
+           <label for="message">Оставьте ваше сообщение: </label>
+           <textarea name="message" id="comment" required rows="5" cols="30" maxlength="200" id="message" placeholder="Оставьте ваше сообщение"></textarea>
+           
+           <p id="warning" style="color:red; display:none;">Превышен лимит символов!</p>
+
+           <button id="submit">Отправить</button>
+
+           <!-- <label for=""></label>
+           <input id="">
+           <label for=""></label>
+           <input id="">
+           <label for=""></label>
+           <input id=""> -->
+        </form>
+        </article>
+        
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
